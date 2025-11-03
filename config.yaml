@@ -1,0 +1,27 @@
+MessConfig:
+    Aktiv: false
+    Messinterval_Minuten: 0.015
+    
+    # Wenn keine neuen Daten vom Smartmeter abgefragt werden können, werden nach DataTimeout_Minuten Minuten alle Heizstäbe deaktiviert.
+    DataTimeout_Minuten: 0.015
+
+    # Alle Messwerte der letzten Durchschnitt_Sekunden Sekunden werden gemittelt für die Berechnung.
+    Durchschnitt_Sekunden: 30
+
+HeizstäbeConfig:
+    Aktiv: true
+    GPIO_Stab1: 5
+    GPIO_Stab2: 6
+    GPIO_Stab3: 13
+
+    # Nach Zufallsheizstabreset_Minuten Minuten in denen alle Heizstäbe ausgeschaltet sind, wird zufällig ein neuer 'Startheizstab' ausgewählt.
+    Zufallsheizstabreset_Minuten: 0.05
+
+    # Minimale Einspeisung für Aktivierung eines Heizstabs (kW)
+    Einspeiseschranke: 3000
+
+
+TasterConfig:
+    Aktiv: true
+    GPIO: 16
+    Heizminuten: 60
