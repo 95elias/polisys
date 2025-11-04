@@ -1,0 +1,19 @@
+log_level: DEBUG
+
+heating_rods:
+    pins:
+        - pin: 5
+          inverted: true
+          default_logic: false
+        - pin: 6
+          inverted: true
+          default_logic: false
+        - pin: 13
+          inverted: true
+          default_logic: false
+
+button:
+    pin: 
+        pin: 16
+        inverted: false
+        pull_down: true

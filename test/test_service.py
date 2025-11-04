@@ -1,4 +1,4 @@
-from heater_service.service import Service
+from polisys.service import Service
 from unittest.mock import Mock
 
 

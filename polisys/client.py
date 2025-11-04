@@ -1,6 +1,6 @@
 import requests
 import logging
-from heater_service.config import Config
+from polisys.config import Config
 
 
 class DataPoint:

@@ -1,5 +1,11 @@
-from heater_service.gpio.gpio import GPIOControl
-from heater_service.config import Config
+from polisys.gpio.gpio import GPIOControl
+from polisys.config import Config
+from polisys.gpio.gpio import PinInputCfg
+from pydantic import BaseModel
+
+
+class ButtonCfg(BaseModel):
+    pin: PinInputCfg
 
 
 class Button:

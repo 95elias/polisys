@@ -2,7 +2,7 @@ import RPi.GPIO as GPIO
 import logging
 import datetime
 import random
-from heater_service.config import Config
+from polisys.config import Config
 from threading import Lock
 
 

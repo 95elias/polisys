@@ -1,4 +1,4 @@
-from heater_service.ir_head import IrHead
+from polisys.ir_head import IrHead
 import logging
 
 

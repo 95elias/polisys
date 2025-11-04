@@ -1,7 +1,7 @@
-from heater_service.client import DataAcquisition
+from polisys.client import DataAcquisition
 from datetime import datetime
-from heater_service.config import Config
-from heater_service.calc_heating import HeaterAlgorithm
+from polisys.config import Config
+from polisys.calc_heating import HeaterAlgorithm
 
 
 class AutoHeating:

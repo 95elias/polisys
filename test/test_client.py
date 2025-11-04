@@ -1,4 +1,4 @@
-from heater_service.client import DataPoint
+from polisys.client import DataPoint
 
 
 def test_average():

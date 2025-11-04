@@ -1,7 +1,7 @@
 import logging
-from heater_service.config import Config
+from polisys.config import Config
 from datetime import datetime
-from heater_service.gpio.button import Button
+from polisys.gpio.button import Button
 
 
 class ManualHeating:

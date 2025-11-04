@@ -1,17 +1,17 @@
 import time
-from heater_service.config import Config
-from heater_service.manual_heating import ManualHeating
-from heater_service.auto_heating import AutoHeating
-from heater_service.gpio.heat_sticks import HeatSticks
-from heater_service.gpio.gpio import GPIOControl
-from heater_service.gpio.button import Button
+from polisys.config import Config
+from polisys.manual_heating import ManualHeating
+from polisys.auto_heating import AutoHeating
+from polisys.gpio.heating_rods import HeatingRods
+from polisys.gpio.gpio import GPIOControl
+from polisys.gpio.button import Button
 
 
 class Service:
     def __init__(self, gpios: GPIOControl) -> None:
         self.gpios = gpios
         self.auto_heating = AutoHeating()
-        self.stick_control = HeatSticks(gpios)
+        self.stick_control = HeatingRods(gpios)
         self.button = Button(gpios)
         self.manual_heating = ManualHeating(self.button)
 
